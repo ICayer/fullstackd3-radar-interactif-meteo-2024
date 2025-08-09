@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Merriweather+Sans:ital,wght@0,300..800;1,300..800&family=Overpass:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+         <link rel="stylesheet" href="./style.css" type="text/css"></link>
+         <script src="https://unpkg.com/d3@7.9.0/dist/d3.min.js"></script>
+<title>Météo de mon village en 2024</title>
+    </head>
+    <body>
+        <h2 class="title">
+            Météo de mon village en 2024
+        </h2>
+
+        <div id="wrapper" class="wrapper">
+
+        <div id="tooltip" class="tooltip">
+            <div id="tooltip-date" class="tooltip-date"></div>
+            <div id="tooltip-temperature" class="tooltip-temperature">
+                <span id="tooltip-temperature-min"></span>
+                -
+                <span id="tooltip-temperature-max"></span>
+            </div>
+            <div class="tooltip-metric tooltip-uv">
+                <div>Indice UV</div>
+                <div id="tooltip-uv"></div>
+            </div>
+            <div class="tooltip-metric tooltip-cloud">
+                <div>Couverture nuageuse (en %)</div>
+                <div id="tooltip-cloud"></div>
+            </div>
+            <div class="tooltip-metric tooltip-precipitation">
+                <div>Précipitations (en mm)</div>
+                <div id="tooltip-precipitation"></div>
+            </div>
+            <div class="tooltip-metric tooltip-precipitation-type">
+                <div>Type de précipitation</div>
+                <div id="tooltip-precipitation-type"></div>
+            </div>
+        </div>
+
+
+        <script src="./chart.js"></script>
+    </body>
+</html>
